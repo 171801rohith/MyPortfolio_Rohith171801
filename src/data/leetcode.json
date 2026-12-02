@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:21:32.111Z",
+  "generatedAt": "2026-12-02T21:48:33.129Z",
   "username": "hydumGoRFC",
   "profileUrl": "https://leetcode.com/u/hydumGoRFC/",
   "solved": 493,
@@ -7,13 +7,13 @@
   "difficulties": [
     {
       "name": "Easy",
-      "solved": 286,
-      "total": 979
+      "solved": 285,
+      "total": 978
     },
     {
       "name": "Medium",
-      "solved": 192,
-      "total": 2154
+      "solved": 193,
+      "total": 2155
     },
     {
       "name": "Hard",
@@ -21,7 +21,7 @@
       "total": 996
     }
   ],
-  "ranking": 227115,
+  "ranking": 227225,
   "badges": [
     "200 Days Badge 2026",
     "100 Days Badge 2026",
